@@ -16,7 +16,7 @@ function ListaDiscos() {
     setCarregando(true);
     setErro('');
     try {
-      const dados = await buscarDiscos(pagina, 6);
+      const dados = await buscarDiscos(pagina, 12);
       setDiscos(dados.discos);
       setPaginaAtual(dados.paginaAtual);
       setTotalPaginas(dados.totalPaginas);

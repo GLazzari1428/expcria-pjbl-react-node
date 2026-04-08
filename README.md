@@ -1,14 +1,8 @@
 # PJBL - Sistema de Gerenciamento de Coleção de Vinil
 
-Sistema web para gerenciamento de uma colecao de discos de vinil. Permite cadastrar, listar, visualizar, editar e excluir discos.
+Projeto referente a matéria de Experiência Criativa: Inovando Colaborativamente, onde foi desenvolvido um sistema de gerenciamento de coleção de vinil. As principais tecnologias utilizadas foram React (Vite), Node.js, Express, MySQL e CSS.
 
-Desenvolvido por Gustavo Tasca Lazzari.
-
-## Tecnologias
-
-Frontend: React (Vite), React Router DOM, CSS puro
-Backend: Node.js, Express, mysql2, cors
-Banco de dados: MySQL
+Aluno: **Gustavo Tasca Lazzari**.
 
 ## Estrutura do Projeto
 
@@ -31,42 +25,38 @@ expcria-pjbl/
 
 ### 1. Banco de Dados
 
-Tenha o MySQL instalado e rodando. Abra o terminal do MySQL ou um cliente como o MySQL Workbench e execute o script:
+Basta importar o arquivo **sql/colecao_discos.sql** pelo MySQL Workbench (Server > Data Import).
 
-```
-source caminho/para/sql/colecao_discos.sql
-```
-
-Ou importe o arquivo sql/colecao_discos.sql pelo MySQL Workbench (Server > Data Import).
-
-Se a senha do seu MySQL for diferente de vazio, abra o arquivo backend/banco/conexao.js e altere o campo password.
+> Se a senha do MySQL for diferente de *null*, abra o arquivo *backend/banco/conexao.js* e altere o campo password.
 
 ### 2. Backend
 
 Abra um terminal na pasta backend e execute:
 
 ```
+cd backend
 npm install
 node server.js
 ```
 
-O servidor vai iniciar na porta 3001.
+O servidor é iniciado na porta 3001.
 
 ### 3. Frontend
 
 Abra outro terminal na pasta frontend e execute:
 
 ```
+cd frontend
 npm install
 npm run dev
 ```
 
-O frontend vai iniciar em http://127.0.0.1:5173.
+O frontend é iniciado em http://127.0.0.1:5173.
 
 ## Funcionalidades
 
-- Listagem de discos com paginacao
-- Cadastro de novos discos (titulo, artista, genero, ano, gravadora, estado de conservacao)
+- Listagem de discos com paginação
+- Cadastro de novos discos (titulo, artista, genero, ano, gravadora, estado de conservação)
 - Edicao de discos existentes
 - Exclusao de discos com confirmacao
 - Visualizacao detalhada de um disco
