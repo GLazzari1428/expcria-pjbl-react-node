@@ -1,0 +1,5 @@
+node_modules/
+.env
+.DS_Store
+docker-compose.yml
+descricao_trabalho.pdf
